@@ -23,31 +23,36 @@ Tailwind 유틸(`bg-brand`, `text-ink`, `border-line` 등)로 바로 사용합�
 
 ## 2. 타이포그래피
 
-- 서체: **Pretendard Variable** (CDN, 한/영 공용), 폴백 system-ui
+- 서체: **A2Z (에이투지체)** — `public/fonts/` 셀프호스팅(woff2, weight 400~800), 폴백 Pretendard → system-ui
 - Display 56 / H2 40 / H3 21 / Body 16 / Caption 13 / Eyebrow 13(자간 0.24em, 브랜드 컬러)
 - 기본 자간 `-0.01em`, 굵기는 `font-extrabold`(제목) · `font-bold` · `font-semibold` 위주
 
 ## 3. 버튼
 
+> 병원 시안 톤에 맞춰 **모든 버튼은 직각(모서리 0)**.
+
 | 종류 | 스타일 |
 |------|--------|
-| Primary | `bg-brand text-white rounded-full` (호버 `bg-brand-dark`) |
-| Outline | `border border-brand text-brand rounded-full` (호버 채움) |
-| Dark | `bg-ink text-white rounded-full` |
+| Primary | `bg-brand text-white` (호버 `bg-brand-dark`) |
+| Outline | `border border-brand text-brand` (호버 채움) |
+| Dark | `bg-ink text-white` |
 | On-dark Outline | `border-white/25 text-white` |
 
 ## 4. 컴포넌트
 
-- **카드**: `rounded-2xl border border-line bg-white`, 호버 시 살짝 떠오르며 그림자
-- **아이콘 타일**: `rounded-xl bg-brand-soft text-brand` (44~56px)
-- **칩/뱃지**: `rounded-full` · 작은 라벨 (야간진료, BEFORE/AFTER 등)
-- **폼 인풋**: `.dental-input` (포커스 시 브랜드 컬러 링)
+- **카드**: `border border-line bg-white` (직각), 호버 시 살짝 떠오르며 그림자
+- **Digital 카드**: 좌측 `border-l-[3px] border-l-brand` 빨간 라인 + 정사각 아이콘 타일
+- **아이콘 타일**: `bg-brand-soft text-brand` 정사각 (44~56px)
+- **칩/뱃지**: 직각 작은 라벨 (야간진료, BEFORE/AFTER 등)
+- **폼 인풋**: `.dental-input` 직각, 포커스 시 브랜드 컬러 링
+- **로고**: 빨간 정사각 `SD` 마크 + `시스템치과` / `SYSTEM DENTAL CLINIC`
 
 ## 5. 레이아웃 · 반응형
 
 - 콘텐츠 폭: `.wrap` = max **1240px**, 좌우 패딩 24px(모바일 18px)
 - 섹션 여백: `py-20` (모바일) → `py-28` (md+)
 - 브레이크포인트: 모바일 기본 → `sm 640` → `lg 1024`
+- **모서리: 직각(radius 0)** — 카드·버튼·이미지·인풋 모두 각짐. 원형은 아이콘 배지·슬라이더 핸들·재생 버튼만 예외
 - 섹션 배경은 라이트(soft/white) ↔ 다크(ink) ↔ 레드(brand) 를 교차해 리듬 생성
 
 ## 6. 아이콘

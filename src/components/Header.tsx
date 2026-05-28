@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ToothIcon, PhoneIcon, MenuIcon, CloseIcon } from "./icons";
+import { PhoneIcon, MenuIcon, CloseIcon } from "./icons";
 
 const NAV = [
   { label: "치과소개", href: "#doctors" },
@@ -42,8 +42,8 @@ export default function Header() {
       <div className="wrap flex h-[76px] items-center justify-between">
         {/* Logo */}
         <a href="#top" className="flex items-center gap-2.5" aria-label="시스템치과 홈">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-brand text-white">
-            <ToothIcon className="h-5 w-5" />
+          <span className="grid h-9 w-9 place-items-center bg-brand text-[13px] font-extrabold tracking-tight text-white">
+            SD
           </span>
           <span className="leading-none">
             <span
@@ -91,7 +91,7 @@ export default function Header() {
           </a>
           <a
             href="#consult"
-            className="rounded-full bg-brand px-5 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-brand-dark"
+            className="bg-brand px-5 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-brand-dark"
           >
             상담예약
           </a>
@@ -129,14 +129,14 @@ export default function Header() {
           <div className="flex gap-3 py-4">
             <a
               href="tel:0507-1470-2875"
-              className="flex flex-1 items-center justify-center gap-2 rounded-full border border-line py-3 text-[15px] font-bold text-ink"
+              className="flex flex-1 items-center justify-center gap-2 border border-line py-3 text-[15px] font-bold text-ink"
             >
               <PhoneIcon className="h-4 w-4 text-brand" /> 전화상담
             </a>
             <a
               href="#consult"
               onClick={() => setOpen(false)}
-              className="flex-1 rounded-full bg-brand py-3 text-center text-[15px] font-bold text-white"
+              className="flex-1 bg-brand py-3 text-center text-[15px] font-bold text-white"
             >
               상담예약
             </a>

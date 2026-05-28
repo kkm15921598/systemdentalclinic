@@ -23,7 +23,7 @@ export default function DigitalSystem() {
       <div className="wrap grid gap-12 lg:grid-cols-2 lg:gap-16">
         {/* left visual */}
         <Reveal className="relative">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-soft to-white p-8 sm:p-10">
+          <div className="relative overflow-hidden bg-gradient-to-b from-soft to-white p-8 sm:p-10">
             <div className="pointer-events-none absolute inset-0 [background:radial-gradient(circle_at_50%_40%,rgba(161,45,46,0.06),transparent_60%)]" />
             <div className="relative mx-auto aspect-[535/660] w-full max-w-[360px]">
               <Image
@@ -48,7 +48,7 @@ export default function DigitalSystem() {
               </p>
               <a
                 href="#consult"
-                className="mt-7 inline-flex items-center gap-2 rounded-full border border-brand px-6 py-3 text-[15px] font-bold text-brand transition-colors hover:bg-brand hover:text-white"
+                className="mt-7 inline-flex items-center gap-2 border border-brand px-6 py-3 text-[15px] font-bold text-brand transition-colors hover:bg-brand hover:text-white"
               >
                 자세히보기 <ArrowRight className="h-4 w-4" />
               </a>
@@ -60,8 +60,8 @@ export default function DigitalSystem() {
         <ul className="flex flex-col justify-center gap-4">
           {CARDS.map((c, i) => (
             <Reveal as="li" key={c.title} delay={i * 80}>
-              <div className="group flex items-center gap-5 rounded-2xl border border-line bg-white p-5 transition-all hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-[0_18px_40px_-24px_rgba(161,45,46,0.45)]">
-                <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand transition-colors group-hover:bg-brand group-hover:text-white">
+              <div className="group flex items-center gap-5 border border-line border-l-[3px] border-l-brand bg-white p-5 transition-all hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-24px_rgba(161,45,46,0.45)]">
+                <span className="grid h-14 w-14 shrink-0 place-items-center bg-brand-soft text-brand transition-colors group-hover:bg-brand group-hover:text-white">
                   <c.icon className="h-7 w-7" />
                 </span>
                 <div className="min-w-0 border-l border-line pl-5">

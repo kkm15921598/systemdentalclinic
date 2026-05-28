@@ -35,14 +35,14 @@ export default function Doctors() {
 
           <a
             href="#consult"
-            className="mt-9 inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white px-6 py-3 text-[15px] font-bold text-ink transition-colors hover:border-brand hover:text-brand"
+            className="mt-9 inline-flex items-center gap-2 border border-ink/15 bg-white px-6 py-3 text-[15px] font-bold text-ink transition-colors hover:border-brand hover:text-brand"
           >
             자세히보기 <ArrowRight className="h-4 w-4" />
           </a>
         </Reveal>
 
         <Reveal delay={120} className="relative">
-          <div className="relative mx-auto aspect-[786/516] w-full max-w-[560px] overflow-hidden rounded-3xl bg-white shadow-[0_24px_60px_-28px_rgba(0,0,0,0.3)]">
+          <div className="relative mx-auto aspect-[786/516] w-full max-w-[560px] overflow-hidden bg-white shadow-[0_24px_60px_-28px_rgba(0,0,0,0.3)]">
             <Image
               src="/images/doctors.png"
               alt="시스템치과 의료진"
@@ -51,7 +51,7 @@ export default function Doctors() {
               className="object-cover"
             />
           </div>
-          <div className="absolute -bottom-5 left-1/2 hidden -translate-x-1/2 rounded-full bg-brand px-7 py-3 text-[14px] font-bold text-white shadow-lg sm:block">
+          <div className="absolute -bottom-5 left-1/2 hidden -translate-x-1/2 bg-brand px-7 py-3 text-[14px] font-bold text-white shadow-lg sm:block">
             분야별 전문 의료진 협진 시스템
           </div>
         </Reveal>

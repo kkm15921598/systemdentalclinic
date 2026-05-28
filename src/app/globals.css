@@ -1,6 +1,42 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
 @import "tailwindcss";
 
+@font-face {
+  font-family: "A2Z";
+  src: url("/fonts/a2z-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "A2Z";
+  src: url("/fonts/a2z-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "A2Z";
+  src: url("/fonts/a2z-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "A2Z";
+  src: url("/fonts/a2z-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "A2Z";
+  src: url("/fonts/a2z-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
   --color-brand: #a12d2e;
   --color-brand-dark: #87211f;
@@ -11,8 +47,8 @@
   --color-soft: #f4f3f2;
   --color-line: #e6e4e2;
 
-  --font-sans: "Pretendard Variable", Pretendard, system-ui, -apple-system,
-    "Segoe UI", Roboto, "Helvetica Neue", "Apple SD Gothic Neo",
+  --font-sans: "A2Z", "Pretendard Variable", Pretendard, system-ui,
+    -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Apple SD Gothic Neo",
     "Malgun Gothic", sans-serif;
 }
 
@@ -97,7 +133,7 @@ body {
 /* ---- form inputs ---- */
 .dental-input {
   width: 100%;
-  border-radius: 0.75rem;
+  border-radius: 0;
   border: 1px solid var(--color-line);
   background: #fafafa;
   padding: 0.85rem 1rem;

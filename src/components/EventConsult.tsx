@@ -65,7 +65,7 @@ export default function EventConsult() {
           </ul>
 
           {/* form card */}
-          <div id="consult" className="relative scroll-mt-28 rounded-3xl bg-white p-7 shadow-[0_24px_60px_-30px_rgba(0,0,0,0.3)] sm:p-9">
+          <div id="consult" className="relative scroll-mt-28 bg-white p-7 shadow-[0_24px_60px_-30px_rgba(0,0,0,0.3)] sm:p-9">
             <span className="absolute -top-7 left-1/2 grid h-14 w-14 -translate-x-1/2 place-items-center rounded-full bg-brand text-white shadow-lg">
               <ToothIcon className="h-7 w-7" />
             </span>
@@ -84,7 +84,7 @@ export default function EventConsult() {
                 <button
                   type="button"
                   onClick={() => setDone(false)}
-                  className="mt-6 rounded-full border border-line px-5 py-2.5 text-[14px] font-bold text-ink"
+                  className="mt-6 border border-line px-5 py-2.5 text-[14px] font-bold text-ink"
                 >
                   다시 신청하기
                 </button>
@@ -143,7 +143,7 @@ export default function EventConsult() {
                   <button
                     type="submit"
                     disabled={!agree}
-                    className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl bg-brand py-4 text-[16px] font-bold text-white transition-colors hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-50"
+                    className="mt-2 flex w-full items-center justify-center gap-2 bg-brand py-4 text-[16px] font-bold text-white transition-colors hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     혜택 상담 신청하기 <ArrowRight className="h-5 w-5" />
                   </button>

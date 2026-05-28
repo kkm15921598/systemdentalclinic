@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
   ToothIcon,
   PhoneIcon,
@@ -73,8 +74,8 @@ export default function StyleGuide() {
       <div className="bg-ink-deep py-16 text-white">
         <div className="wrap">
           <div className="flex items-center gap-2.5">
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-brand">
-              <ToothIcon className="h-5 w-5" />
+            <span className="grid h-9 w-9 place-items-center bg-brand text-[13px] font-extrabold tracking-tight text-white">
+              SD
             </span>
             <span className="text-[13px] font-bold tracking-[0.22em] text-white/60">
               SYSTEM DENTAL CLINIC
@@ -87,12 +88,12 @@ export default function StyleGuide() {
             시스템치과 홈페이지에 사용된 색상 · 타이포그래피 · 버튼 · 컴포넌트 ·
             아이콘을 정리한 리빙 스타일가이드입니다. 실제 코드 토큰과 동기화됩니다.
           </p>
-          <a
+          <Link
             href="/"
-            className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-[14px] font-bold transition-colors hover:bg-white/10"
+            className="mt-6 inline-flex items-center gap-2 border border-white/25 px-5 py-2.5 text-[14px] font-bold transition-colors hover:bg-white/10"
           >
             <ChevronLeft className="h-4 w-4" /> 홈으로 돌아가기
-          </a>
+          </Link>
         </div>
       </div>
 
@@ -101,7 +102,7 @@ export default function StyleGuide() {
         <Section title="01 · 컬러 (Color)">
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
             {COLORS.map((c) => (
-              <div key={c.name} className="overflow-hidden rounded-xl border border-line">
+              <div key={c.name} className="overflow-hidden border border-line">
                 <div
                   className="flex h-24 items-end p-3"
                   style={{
@@ -124,7 +125,7 @@ export default function StyleGuide() {
         {/* Typography */}
         <Section title="02 · 타이포그래피 (Typography)">
           <p className="mb-6 text-[13px] text-ink/50">
-            서체 : Pretendard Variable — 한글/영문 모두 사용
+            서체 : A2Z (에이투지체) — 한글/영문 공용 · 폴백 Pretendard
           </p>
           <div className="space-y-4">
             <TypeRow label="Display / 56" cls="text-[56px] font-extrabold leading-none">
@@ -150,17 +151,20 @@ export default function StyleGuide() {
 
         {/* Buttons */}
         <Section title="03 · 버튼 (Button)">
+          <p className="mb-6 text-[13px] text-ink/50">
+            모든 버튼·카드는 <b className="text-ink">직각(모서리 0)</b> — 병원 시안의 각진 톤을 따릅니다.
+          </p>
           <div className="flex flex-wrap items-center gap-4">
-            <button className="rounded-full bg-brand px-6 py-3 text-[15px] font-bold text-white">
+            <button className="bg-brand px-6 py-3 text-[15px] font-bold text-white">
               Primary · 상담예약
             </button>
-            <button className="inline-flex items-center gap-2 rounded-full border border-brand px-6 py-3 text-[15px] font-bold text-brand">
+            <button className="inline-flex items-center gap-2 border border-brand px-6 py-3 text-[15px] font-bold text-brand">
               Outline · 자세히보기 <ArrowRight className="h-4 w-4" />
             </button>
-            <button className="rounded-full bg-ink px-6 py-3 text-[15px] font-bold text-white">
+            <button className="bg-ink px-6 py-3 text-[15px] font-bold text-white">
               Dark · 오시는 길
             </button>
-            <button className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-ink px-6 py-3 text-[15px] font-bold text-white">
+            <button className="inline-flex items-center gap-2 border border-white/25 bg-ink px-6 py-3 text-[15px] font-bold text-white">
               On-dark Outline
             </button>
           </div>
@@ -170,8 +174,8 @@ export default function StyleGuide() {
         <Section title="04 · 컴포넌트 (Components)">
           <div className="grid gap-6 md:grid-cols-3">
             {/* feature card */}
-            <div className="flex items-center gap-5 rounded-2xl border border-line bg-white p-5">
-              <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand">
+            <div className="flex items-center gap-5 border border-line border-l-[3px] border-l-brand bg-white p-5">
+              <span className="grid h-14 w-14 shrink-0 place-items-center bg-brand-soft text-brand">
                 <ScanIcon className="h-7 w-7" />
               </span>
               <div className="border-l border-line pl-5">
@@ -181,25 +185,25 @@ export default function StyleGuide() {
             </div>
 
             {/* badge + chips */}
-            <div className="rounded-2xl border border-line bg-white p-5">
+            <div className="border border-line bg-white p-5">
               <div className="flex flex-wrap gap-2">
-                <span className="rounded-full bg-brand-soft px-3 py-1 text-[12px] font-semibold text-brand">
+                <span className="bg-brand-soft px-3 py-1 text-[12px] font-semibold text-brand">
                   야간진료
                 </span>
-                <span className="rounded-full bg-brand px-3 py-1 text-[12px] font-bold text-white">
+                <span className="bg-brand px-3 py-1 text-[12px] font-bold text-white">
                   AFTER
                 </span>
-                <span className="rounded-full bg-ink px-3 py-1 text-[12px] font-bold text-white">
+                <span className="bg-ink px-3 py-1 text-[12px] font-bold text-white">
                   BEFORE
                 </span>
               </div>
-              <span className="mt-4 inline-flex items-center gap-2 rounded-full border border-white/30 bg-ink px-4 py-1.5 text-[12px] font-semibold text-white">
+              <span className="mt-4 inline-flex items-center gap-2 border border-white/30 bg-ink px-4 py-1.5 text-[12px] font-semibold text-white">
                 SYSTEM DENTAL CLINIC · 명동
               </span>
             </div>
 
             {/* input */}
-            <div className="rounded-2xl border border-line bg-white p-5">
+            <div className="border border-line bg-white p-5">
               <label className="mb-1.5 block text-[14px] font-semibold text-ink">
                 이름<span className="ml-0.5 text-brand">*</span>
               </label>
@@ -214,7 +218,7 @@ export default function StyleGuide() {
             {ICONS.map(({ C, n }) => (
               <div
                 key={n}
-                className="flex flex-col items-center gap-2 rounded-xl border border-line py-5 text-ink"
+                className="flex flex-col items-center gap-2 border border-line py-5 text-ink"
               >
                 <C className="h-7 w-7 text-brand" />
                 <span className="text-[11px] text-ink/55">{n}</span>
@@ -229,7 +233,8 @@ export default function StyleGuide() {
             <li>· 콘텐츠 최대 너비 : <b className="text-ink">1240px</b> (.wrap, 좌우 패딩 24px / 모바일 18px)</li>
             <li>· 섹션 상하 여백 : <b className="text-ink">py-20</b> (모바일) → <b className="text-ink">py-28</b> (md 이상)</li>
             <li>· 반응형 분기 : 모바일 기본 → <b className="text-ink">sm 640</b> · <b className="text-ink">lg 1024</b></li>
-            <li>· 카드 라운드 : 16~24px (rounded-2xl / rounded-3xl)</li>
+            <li>· 모서리 : <b className="text-ink">직각 (radius 0)</b> — 카드·버튼·이미지 모두 각짐</li>
+            <li>· 원형은 예외 : 아이콘 배지 · 슬라이더 핸들 · 재생 버튼만 원형</li>
           </ul>
         </Section>
 

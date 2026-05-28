@@ -22,7 +22,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-ink-deep/78 via-ink-deep/60 to-ink-deep/88" />
 
         <div className="wrap relative z-10 flex h-full flex-col items-center justify-center text-center">
-          <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-[13px] font-semibold tracking-wide text-white/90 backdrop-blur">
+          <p className="mb-4 inline-flex items-center gap-2 border border-white/30 bg-white/10 px-4 py-1.5 text-[13px] font-semibold tracking-wide text-white/90 backdrop-blur">
             SYSTEM DENTAL CLINIC · 명동
           </p>
           <h1 className="text-balance text-[34px] font-extrabold leading-[1.25] text-white sm:text-[44px] md:text-[56px]">
@@ -40,13 +40,13 @@ export default function Hero() {
 
       {/* Floating info bar */}
       <div className="wrap relative z-20 -mt-14 md:-mt-20">
-        <div className="grid gap-px overflow-hidden rounded-2xl bg-line shadow-[0_18px_50px_-20px_rgba(0,0,0,0.35)] md:grid-cols-[1.4fr_1fr_auto]">
+        <div className="grid gap-px overflow-hidden bg-line shadow-[0_18px_50px_-20px_rgba(0,0,0,0.35)] md:grid-cols-[1.4fr_1fr_auto]">
           {/* hours */}
           <div className="bg-white p-6 md:p-7">
             <div className="mb-3 flex items-center gap-2">
               <ClockIcon className="h-5 w-5 text-brand" />
               <span className="text-[15px] font-bold text-ink">진료시간 안내</span>
-              <span className="ml-1 rounded-full bg-brand-soft px-2.5 py-0.5 text-[11px] font-semibold text-brand">
+              <span className="ml-1 bg-brand-soft px-2.5 py-0.5 text-[11px] font-semibold text-brand">
                 야간진료 및 주말진료
               </span>
             </div>

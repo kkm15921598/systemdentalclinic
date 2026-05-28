@@ -63,7 +63,7 @@ export default function OneDayImplant() {
 
           <a
             href="#consult"
-            className="mt-12 inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-[15px] font-bold text-white transition-colors hover:border-brand hover:bg-brand"
+            className="mt-12 inline-flex items-center gap-2 border border-white/25 px-6 py-3 text-[15px] font-bold text-white transition-colors hover:border-brand hover:bg-brand"
           >
             자세히보기 <ArrowRight className="h-4 w-4" />
           </a>
@@ -74,7 +74,7 @@ export default function OneDayImplant() {
           {CHECKS.map((c, i) => (
             <Reveal as="li" key={c.title} delay={i * 100}>
               <div className="flex items-center gap-2.5">
-                <span className="grid h-6 w-6 place-items-center rounded-md bg-brand text-white">
+                <span className="grid h-6 w-6 place-items-center bg-brand text-white">
                   <CheckIcon className="h-4 w-4" />
                 </span>
                 <span className="text-[13px] font-bold tracking-wide text-brand">

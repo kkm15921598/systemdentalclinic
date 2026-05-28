@@ -1,11 +1,5 @@
 import Image from "next/image";
-import {
-  ClockIcon,
-  PlayIcon,
-  PinIcon,
-  PhoneIcon,
-  ToothIcon,
-} from "./icons";
+import { ClockIcon, PlayIcon, PinIcon, PhoneIcon } from "./icons";
 
 const HOURS = [
   { d: "평일", t: "09:30 - 19:30" },
@@ -30,7 +24,7 @@ export default function Footer() {
 
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
             {/* hours */}
-            <div className="rounded-2xl border border-line bg-soft p-7">
+            <div className="border border-line bg-soft p-7">
               <div className="mb-5 flex items-center gap-2">
                 <ClockIcon className="h-5 w-5 text-brand" />
                 <h3 className="text-[17px] font-bold text-ink">진료시간 안내</h3>
@@ -54,7 +48,7 @@ export default function Footer() {
             </div>
 
             {/* video */}
-            <figure className="group relative overflow-hidden rounded-2xl">
+            <figure className="group relative overflow-hidden">
               <div className="relative aspect-[4/3] w-full">
                 <Image
                   src="/images/youtube.png"
@@ -74,7 +68,7 @@ export default function Footer() {
             </figure>
 
             {/* map */}
-            <div className="relative overflow-hidden rounded-2xl border border-line">
+            <div className="relative overflow-hidden border border-line">
               <div className="relative aspect-[4/3] w-full">
                 <Image
                   src="/images/map.png"
@@ -84,7 +78,7 @@ export default function Footer() {
                   className="object-cover"
                 />
               </div>
-              <div className="absolute left-4 top-4 flex items-center gap-2 rounded-full bg-white/95 px-4 py-2 shadow-md backdrop-blur">
+              <div className="absolute left-4 top-4 flex items-center gap-2 bg-white/95 px-4 py-2 shadow-md backdrop-blur">
                 <PinIcon className="h-4 w-4 text-brand" />
                 <span className="text-[13px] font-bold text-ink">
                   을지로입구역 2번 출구
@@ -100,8 +94,8 @@ export default function Footer() {
         <div className="wrap grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="grid h-9 w-9 place-items-center rounded-full bg-brand text-white">
-                <ToothIcon className="h-5 w-5" />
+              <span className="grid h-9 w-9 place-items-center bg-brand text-[13px] font-extrabold tracking-tight text-white">
+                SD
               </span>
               <span className="leading-none">
                 <span className="block text-[19px] font-extrabold text-white">

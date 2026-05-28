@@ -55,7 +55,7 @@ export default function BeforeAfter() {
           <button
             type="button"
             onClick={() => setPos((p) => Math.max(0, p - 12))}
-            className="hidden h-12 w-12 shrink-0 place-items-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-white sm:grid"
+            className="hidden h-12 w-12 shrink-0 place-items-center text-white/70 transition-colors hover:bg-white/10 hover:text-white sm:grid"
             aria-label="이전"
           >
             <ChevronLeft className="h-7 w-7" />
@@ -68,7 +68,7 @@ export default function BeforeAfter() {
             onPointerMove={onMove}
             onPointerUp={onUp}
             onPointerCancel={onUp}
-            className="relative aspect-[400/272] w-full max-w-[720px] cursor-ew-resize touch-none select-none overflow-hidden rounded-2xl shadow-[0_30px_70px_-30px_rgba(0,0,0,0.6)]"
+            className="relative aspect-[400/272] w-full max-w-[720px] cursor-ew-resize touch-none select-none overflow-hidden shadow-[0_30px_70px_-30px_rgba(0,0,0,0.6)]"
           >
             <Image
               src="/images/after.png"
@@ -93,10 +93,10 @@ export default function BeforeAfter() {
             </div>
 
             {/* labels */}
-            <span className="absolute bottom-3 left-3 rounded-full bg-black/55 px-3.5 py-1 text-[12px] font-bold tracking-wide backdrop-blur">
+            <span className="absolute bottom-3 left-3 bg-black/55 px-3.5 py-1 text-[12px] font-bold tracking-wide backdrop-blur">
               BEFORE
             </span>
-            <span className="absolute bottom-3 right-3 rounded-full bg-brand px-3.5 py-1 text-[12px] font-bold tracking-wide">
+            <span className="absolute bottom-3 right-3 bg-brand px-3.5 py-1 text-[12px] font-bold tracking-wide">
               AFTER
             </span>
 
@@ -115,7 +115,7 @@ export default function BeforeAfter() {
           <button
             type="button"
             onClick={() => setPos((p) => Math.min(100, p + 12))}
-            className="hidden h-12 w-12 shrink-0 place-items-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-white sm:grid"
+            className="hidden h-12 w-12 shrink-0 place-items-center text-white/70 transition-colors hover:bg-white/10 hover:text-white sm:grid"
             aria-label="다음"
           >
             <ChevronRight className="h-7 w-7" />
